@@ -1,4 +1,4 @@
-pip install opencv-python
+pip install opencv-python # run this first to install the library
 import cv2
 # pre-trained models - Object detection (Face,Eye,Smile)
 # pretrained will 10000s of samples with face & without face
